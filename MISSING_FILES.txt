@@ -1,0 +1,10 @@
+Tất cả files đã được tạo đầy đủ! ✅
+
+Các bước tiếp theo:
+1. Giải nén bonjour-nb.zip vào C:\bonjour-nb
+2. Mở VS Code: code C:\bonjour-nb
+3. Điền API keys vào .env.local
+4. Chạy: npm install
+5. Chạy: npm run dev
+6. Mở trình duyệt: http://localhost:3000
+7. Push GitHub & deploy Vercel (xem README.md)

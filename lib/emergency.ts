@@ -1,0 +1,103 @@
+import type { EmergencyScenario } from '@/types'
+
+export const EMERGENCY_SCENARIOS: EmergencyScenario[] = [
+  {
+    id: 'police',
+    title: 'Police / Crime',
+    call: '911',
+    icon: '🚔',
+    color: 'bg-blue-600',
+    phrases: [
+      { fr: 'Au secours! Appelez la police!', vi: 'Cứu tôi với! Gọi cảnh sát!' },
+      { fr: "J'ai besoin de la police.", vi: 'Tôi cần cảnh sát.' },
+      { fr: 'Il y a un vol / une agression.', vi: 'Có vụ trộm / tấn công.' },
+      { fr: 'Je suis à [adresse].', vi: 'Tôi đang ở [địa chỉ].' },
+      { fr: 'Je parle vietnamien. Avez-vous un interprète?', vi: 'Tôi nói tiếng Việt. Bạn có phiên dịch không?' },
+      { fr: "Je ne comprends pas. Pouvez-vous répéter lentement?", vi: 'Tôi không hiểu. Bạn có thể nói chậm lại không?' },
+    ],
+  },
+  {
+    id: 'ambulance',
+    title: 'Medical Emergency',
+    call: '911',
+    icon: '🚑',
+    color: 'bg-red-600',
+    phrases: [
+      { fr: "Appelez une ambulance! C'est urgent!", vi: 'Gọi xe cứu thương! Khẩn cấp!' },
+      { fr: "J'ai besoin d'aide médicale.", vi: 'Tôi cần cấp cứu y tế.' },
+      { fr: 'Il / Elle ne respire plus.', vi: 'Anh/cô ấy không thở nữa.' },
+      { fr: "J'ai une douleur dans la poitrine.", vi: 'Tôi đau ngực.' },
+      { fr: 'Je suis allergique à [médicament].', vi: 'Tôi dị ứng với [thuốc].' },
+      { fr: 'Mon adresse est [adresse].', vi: 'Địa chỉ của tôi là [địa chỉ].' },
+      { fr: 'Je suis diabétique / épileptique.', vi: 'Tôi bị tiểu đường / động kinh.' },
+    ],
+  },
+  {
+    id: 'fire',
+    title: 'Fire',
+    call: '911',
+    icon: '🔥',
+    color: 'bg-orange-600',
+    phrases: [
+      { fr: 'Au feu! Appelez les pompiers!', vi: 'Cháy! Gọi lính cứu hỏa!' },
+      { fr: "Il y a un incendie dans mon immeuble.", vi: 'Có hỏa hoạn trong tòa nhà của tôi.' },
+      { fr: "Sortez immédiatement! C'est un incendie!", vi: 'Ra ngoài ngay lập tức! Cháy rồi!' },
+      { fr: "Je suis coincé(e) au [étage] étage.", vi: 'Tôi bị kẹt ở tầng [số tầng].' },
+      { fr: 'Tous les résidents ont évacué.', vi: 'Tất cả cư dân đã sơ tán.' },
+    ],
+  },
+  {
+    id: 'hospital',
+    title: 'At the Hospital / Clinic',
+    call: '811',
+    icon: '🏥',
+    color: 'bg-teal-600',
+    phrases: [
+      { fr: "J'ai très mal ici.", vi: 'Tôi đau nhiều ở chỗ này.' },
+      { fr: "J'ai de la fièvre depuis deux jours.", vi: 'Tôi bị sốt từ hai ngày nay.' },
+      { fr: "Je vomis / j'ai la diarrhée.", vi: 'Tôi bị nôn / tiêu chảy.' },
+      { fr: "Je prends ces médicaments.", vi: 'Tôi đang uống những thuốc này.' },
+      { fr: "Je n'ai pas encore de médecin de famille.", vi: 'Tôi chưa có bác sĩ gia đình.' },
+      { fr: "Puis-je avoir un interprète en vietnamien?", vi: 'Tôi có thể xin phiên dịch tiếng Việt không?' },
+      { fr: "Quelle est l'ordonnance?", vi: 'Đơn thuốc là gì?' },
+    ],
+  },
+  {
+    id: 'car-accident',
+    title: 'Car Accident',
+    call: '911',
+    icon: '💥',
+    color: 'bg-yellow-600',
+    phrases: [
+      { fr: "Il y a eu un accident de voiture.", vi: 'Có tai nạn xe hơi.' },
+      { fr: "Quelqu'un est blessé.", vi: 'Có người bị thương.' },
+      { fr: "Je suis sur [rue / autoroute].", vi: 'Tôi đang trên đường [tên đường / xa lộ].' },
+      { fr: "Je n'ai pas été blessé(e).", vi: 'Tôi không bị thương.' },
+      { fr: "Voici mon assurance automobile.", vi: 'Đây là bảo hiểm xe hơi của tôi.' },
+      { fr: "Je dois signaler cet accident à ma compagnie d'assurance.", vi: 'Tôi phải báo cáo tai nạn này cho công ty bảo hiểm.' },
+    ],
+  },
+  {
+    id: 'domestic',
+    title: 'Safety / Domestic Violence',
+    call: '911 or 1-800-667-5005',
+    icon: '🆘',
+    color: 'bg-purple-600',
+    phrases: [
+      { fr: "Je suis en danger.", vi: 'Tôi đang gặp nguy hiểm.' },
+      { fr: "J'ai besoin d'un refuge.", vi: 'Tôi cần nơi trú ẩn.' },
+      { fr: "Pouvez-vous m'aider à quitter cette situation?", vi: 'Bạn có thể giúp tôi thoát khỏi tình huống này không?' },
+      { fr: "Je suis victime de violence conjugale.", vi: 'Tôi là nạn nhân của bạo lực gia đình.' },
+      { fr: "Mes enfants sont avec moi.", vi: 'Con tôi đang ở cùng tôi.' },
+    ],
+  },
+]
+
+export const IMPORTANT_NUMBERS = [
+  { label: 'Police / Fire / Ambulance', number: '911', icon: '🆘' },
+  { label: 'NB Tele-Care (health advice 24/7)', number: '811', icon: '🏥' },
+  { label: 'Crisis Line NB', number: '1-800-667-5005', icon: '💜' },
+  { label: 'Poison Control', number: '1-800-222-1222', icon: '☠️' },
+  { label: 'RCMP non-emergency', number: '1-888-506-7267', icon: '👮' },
+  { label: 'Service NB', number: '1-888-762-8600', icon: '🏛️' },
+]

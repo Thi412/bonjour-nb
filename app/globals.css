@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base { body { @apply bg-stone-50 text-stone-900 antialiased; } }
+@layer components {
+  .card    { @apply bg-white rounded-2xl border border-stone-100 shadow-sm; }
+  .btn-red { @apply bg-[#C41E3A] text-white rounded-xl px-4 py-2.5 text-sm font-medium hover:bg-[#a31830] transition-colors active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed; }
+  .chip       { @apply inline-flex items-center gap-1.5 text-xs rounded-full px-2.5 py-1 font-medium; }
+  .chip-red   { @apply chip bg-red-50 text-red-700; }
+  .chip-blue  { @apply chip bg-blue-50 text-blue-700; }
+  .chip-green { @apply chip bg-green-50 text-green-700; }
+  .chip-amber { @apply chip bg-amber-50 text-amber-700; }
+}
